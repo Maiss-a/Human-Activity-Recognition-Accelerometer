@@ -14,7 +14,6 @@ pour faciliter le travail d'extraction on a met chaque activitée dans un fichie
 après l'observation des courbes on a annuler l'activitée (standing walking and going up-down stair car elle n'a pas des caractéristique commun dans ces courbes 
 ## 2-praitraitement:
 après le netoyage de données on a les équilibré en prenat pour chaque individu 988 instance car la fréquence est 52 donc elles représente 19 secondes pour chaque activitée et en les mettant dans un seul fichier 
-https://github.com/Maiss-a/Reconnaissance-de-l-activit-avec-l-acc-l-retion-/blob/main/balance%20and%20concat%20data.ipynb
 
 dans le prétraitement on utilise souvent le module preprocessing de sklearn "Sklearn.preprocessing" qui contient des classes appelées "transformateurs" et des fonctions mathématiques
 nous traitons l'ensemble de nos données de façon cohérente,en transformant toute donnée future de la meme manière qu'on été transformé les données qu'on est servit à l'entrainement de la machine( grace aux transformateur et estimateur).
@@ -37,4 +36,3 @@ après avoir un overfitting dans notre modèle les solution utilisé sont :
 augmenter l'apprentissage avec l'augmentation de nombre d'epochs
 parametre tunning: régler le nombre de neurones , optimizer
 cross validaton: utiliser K-fold cross validation 
-   https://github.com/Maiss-a/Reconnaissance-de-l-activit-avec-l-acc-l-retion-/blob/main/CNN.ipynb
